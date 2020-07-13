@@ -1,3 +1,4 @@
+```YML
 AllSelectorWarning: true
 Loadouts:
   DiamondArmor:
@@ -160,3 +161,4 @@ SmartEquip:
   BUCKET:
   - '8'
   - 'OFF_HAND'
+```
